@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sir Consult — custom software, accounting, and Xtra ERP. Bilingual services for businesses in Egypt and beyond."
+    />
+    <title>Sir Consult | Software &amp; Accounting Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                navy: "#1a2744",
+                ink: "#0f172a",
+                gold: "#b8860b",
+                goldlight: "#d4a84b",
+                xtra: "#0284c7",
+                xtradark: "#0369a1",
+              },
+              logo: {
+                deep: "#0a0a28",
+                navy: "#101040",
+                surface: "#151552",
+                line: "#1c1c6b",
+                gold: "#c5a059",
+                goldbright: "#e4c77a",
+                xtra: "#00aeef",
+                xtradim: "#0095cf",
+              },
+            },
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "Cairo", "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              soft: "0 4px 24px -4px rgba(26, 39, 68, 0.08), 0 8px 48px -12px rgba(26, 39, 68, 0.12)",
+              lift: "0 12px 40px -16px rgba(26, 39, 68, 0.18)",
+              glowgold: "0 0 40px rgba(197, 160, 89, 0.22)",
+              glowxtra: "0 0 36px rgba(0, 174, 239, 0.25)",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html[dir="rtl"] body {
+        font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+      }
+      .hero-blob {
+        animation: blob 18s ease-in-out infinite;
+      }
+      .hero-blob-delay {
+        animation: blob 22s ease-in-out infinite;
+        animation-delay: -8s;
+      }
+      @keyframes blob {
+        0%,
+        100% {
+          transform: translate(0, 0) scale(1);
+        }
+        33% {
+          transform: translate(30px, -24px) scale(1.05);
+        }
+        66% {
+          transform: translate(-20px, 16px) scale(0.95);
+        }
+      }
+      .gradient-text {
+        background: linear-gradient(135deg, #b8860b 0%, #d4a84b 40%, #1a2744 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .dark .gradient-text {
+        background: linear-gradient(135deg, #c5a059 0%, #e4c77a 45%, #ffffff 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+      }
+      details.faq summary::-webkit-details-marker {
+        display: none;
+      }
+      .nav-link.active {
+        color: #b8860b;
+      }
+      html:not([dir="rtl"]) .nav-link.active {
+        box-shadow: inset 0 -2px 0 #b8860b;
+      }
+      html[dir="rtl"] .nav-link.active {
+        box-shadow: inset 0 -2px 0 #b8860b;
+      }
+      .dark .nav-link.active {
+        color: #e4c77a;
+      }
+      html.dark:not([dir="rtl"]) .nav-link.active,
+      html.dark[dir="rtl"] .nav-link.active {
+        box-shadow: inset 0 -2px 0 #c5a059;
+      }
+      #lightbox {
+        animation: lbIn 0.25s ease;
+      }
+      @keyframes lbIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      html.dark {
+        color-scheme: dark;
+      }
+      html:not(.dark) {
+        color-scheme: light;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden selection:bg-brand-gold/30 dark:bg-logo-deep dark:text-slate-200 dark:selection:bg-logo-gold/35 transition-colors duration-300">
+    <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden dark:hidden" aria-hidden="true">
+      <div
+        class="hero-blob absolute -top-32 -right-24 w-[520px] h-[520px] rounded-full bg-gradient-to-br from-amber-100/90 via-sky-50/80 to-transparent blur-3xl opacity-90"
+      ></div>
+      <div
+        class="hero-blob-delay absolute top-1/2 -left-32 w-[420px] h-[420px] rounded-full bg-gradient-to-tr from-sky-100/70 via-slate-100/60 to-transparent blur-3xl opacity-80"
+      ></div>
+    </div>
+    <div class="hidden dark:block fixed inset-0 pointer-events-none -z-10 overflow-hidden" aria-hidden="true">
+      <div class="hero-blob absolute -top-40 right-0 w-[560px] h-[560px] rounded-full bg-gradient-to-br from-logo-gold/15 via-logo-navy to-transparent blur-3xl opacity-90"></div>
+      <div class="hero-blob-delay absolute bottom-0 -left-20 w-[480px] h-[480px] rounded-full bg-gradient-to-tr from-logo-xtra/12 via-logo-line/30 to-transparent blur-3xl"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-logo-deep via-logo-navy/90 to-logo-deep"></div>
+    </div>
+
+    <header
+      class="fixed top-0 inset-x-0 z-50 border-b border-slate-200/90 bg-white/90 backdrop-blur-md dark:border-logo-gold/25 dark:bg-logo-navy dark:backdrop-blur-none dark:shadow-[0_1px_0_0_rgba(0,0,0,0.35)] transition-shadow duration-300"
+      id="site-header"
+    >
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex items-center gap-3 sm:gap-4 h-14 md:h-16">
+          <!-- Brand -->
+          <a href="#top" class="flex items-center gap-2.5 sm:gap-3 min-w-0 shrink-0 group">
+            <img
+              src="img/5931802323925536158%281%29.jpg"
+              alt="Sir Consult"
+              class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover shrink-0 ring-2 ring-amber-200/70 dark:ring-logo-gold/55 dark:shadow-[0_0_20px_rgba(197,160,89,0.25)] group-hover:ring-amber-400/60 dark:group-hover:ring-logo-goldbright/70 transition-all duration-300"
+            />
+            <div class="leading-tight min-w-0 hidden sm:flex flex-col">
+              <span class="font-bold text-brand-navy dark:text-white text-sm tracking-tight truncate">Sir Consult</span>
+              <span class="text-[11px] text-slate-600 dark:text-logo-goldbright font-medium leading-snug lang-en">Software &amp; Accounting</span>
+              <span class="text-[11px] text-slate-600 dark:text-logo-goldbright font-medium leading-snug lang-ar hidden">برمجيات ومحاسبة</span>
+            </div>
+          </a>
+
+          <!-- Center nav (desktop) -->
+          <nav
+            class="hidden lg:flex flex-1 items-center justify-center gap-0.5 min-w-0 mx-2 text-[13px] font-semibold text-slate-700 dark:text-slate-50"
+            aria-label="Primary"
+          >
+            <a href="#about" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-en" data-section="about">About</a>
+            <a href="#about" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-ar hidden" data-section="about">من نحن</a>
+            <a href="#services" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-en" data-section="services">Services</a>
+            <a href="#services" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-ar hidden" data-section="services">الخدمات</a>
+            <a href="#xtra" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap" data-section="xtra">Xtra ERP</a>
+            <a href="#work" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-en" data-section="work">Work</a>
+            <a href="#work" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-ar hidden" data-section="work">أعمالنا</a>
+            <a href="#process" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-en" data-section="process">Process</a>
+            <a href="#process" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-ar hidden" data-section="process">الطريقة</a>
+            <a href="#contact" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-en" data-section="contact">Contact</a>
+            <a href="#contact" class="nav-link px-2.5 py-2 rounded-md hover:bg-slate-100/90 dark:hover:bg-white/12 dark:hover:text-white transition-colors whitespace-nowrap lang-ar hidden" data-section="contact">تواصل</a>
+          </nav>
+
+          <!-- Actions -->
+          <div class="flex items-center gap-2 sm:gap-2.5 shrink-0 ms-auto">
+            <div
+              class="hidden sm:flex items-center rounded-lg border border-slate-200/90 dark:border-white/20 bg-slate-50/90 dark:bg-logo-deep/85 p-0.5 shadow-sm dark:shadow-none"
+            >
+              <button
+                type="button"
+                id="theme-toggle"
+                class="p-2 rounded-md text-slate-700 dark:text-logo-goldbright hover:bg-white dark:hover:bg-white/10 transition-colors"
+                aria-label="Toggle dark mode"
+                title="Dark / Light"
+              >
+                <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+                <svg class="w-5 h-5 dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                </svg>
+              </button>
+              <span class="w-px h-5 bg-slate-200 dark:bg-white/25 shrink-0" aria-hidden="true"></span>
+              <button
+                type="button"
+                id="lang-toggle"
+                class="text-xs font-bold px-3 py-2 rounded-md text-slate-700 dark:text-white hover:bg-white dark:hover:bg-white/10 transition-colors tabular-nums"
+              >
+                AR / EN
+              </button>
+            </div>
+            <!-- Mobile: icon-only theme + lang -->
+            <button
+              type="button"
+              id="theme-toggle-mobile"
+              class="sm:hidden p-2 rounded-lg border border-slate-200 dark:border-white/25 text-slate-700 dark:text-logo-goldbright bg-slate-50/90 dark:bg-logo-deep/90"
+              aria-label="Toggle dark mode"
+            >
+              <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+              <svg class="w-5 h-5 dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              id="lang-toggle-mobile"
+              class="sm:hidden text-[11px] font-bold px-2.5 py-2 rounded-lg border border-slate-200 dark:border-white/25 text-slate-700 dark:text-white bg-slate-50/90 dark:bg-logo-deep/90"
+            >
+              AR / EN
+            </button>
+
+            <div class="hidden sm:flex items-center gap-2">
+              <a
+                href="https://www.xtra.co.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center text-xs sm:text-sm font-bold text-white bg-logo-xtra hover:bg-logo-xtradim px-3 sm:px-3.5 py-2 rounded-lg shadow-sm dark:shadow-glowxtra transition-colors"
+                >Xtra</a
+              >
+              <a
+                href="#contact"
+                class="inline-flex items-center text-xs sm:text-sm font-bold text-white bg-brand-navy hover:bg-brand-ink dark:bg-logo-gold dark:text-logo-deep dark:hover:bg-logo-goldbright px-3 sm:px-3.5 py-2 rounded-lg shadow-sm transition-colors lang-en"
+                >Get in touch</a
+              >
+              <a
+                href="#contact"
+                class="inline-flex items-center text-xs sm:text-sm font-bold text-white bg-brand-navy hover:bg-brand-ink dark:bg-logo-gold dark:text-logo-deep dark:hover:bg-logo-goldbright px-3 sm:px-3.5 py-2 rounded-lg shadow-sm transition-colors lang-ar hidden"
+                >تواصل</a
+              >
+            </div>
+
+            <button
+              type="button"
+              id="mobile-menu-btn"
+              class="lg:hidden p-2 rounded-lg border border-slate-200 dark:border-white/25 text-slate-800 dark:text-white bg-slate-50/90 dark:bg-logo-deep/90"
+              aria-label="Menu"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        id="mobile-menu"
+        class="lg:hidden hidden border-t border-slate-200 dark:border-white/15 bg-white dark:bg-logo-deep px-4 py-3 space-y-1 shadow-lg dark:shadow-[0_8px_30px_rgba(0,0,0,0.4)]"
+      >
+        <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-en">About</a>
+        <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-ar hidden">من نحن</a>
+        <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-en">Services</a>
+        <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-ar hidden">الخدمات</a>
+        <a href="#xtra" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10">Xtra ERP</a>
+        <a href="#work" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-en">Work</a>
+        <a href="#work" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-ar hidden">أعمالنا</a>
+        <a href="#process" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-en">Process</a>
+        <a href="#process" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-ar hidden">الطريقة</a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-en">Contact</a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-lg text-slate-800 dark:text-slate-100 font-semibold hover:bg-slate-100 dark:hover:bg-white/10 lang-ar hidden">تواصل</a>
+        <div class="flex gap-2 pt-3 mt-2 border-t border-slate-200 dark:border-white/10 sm:hidden">
+          <a href="https://www.xtra.co.com/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center text-sm font-bold py-2.5 rounded-lg bg-logo-xtra text-white">Xtra</a>
+          <a href="#contact" class="flex-1 text-center text-sm font-bold py-2.5 rounded-lg bg-logo-gold text-logo-deep lang-en">Contact</a>
+          <a href="#contact" class="flex-1 text-center text-sm font-bold py-2.5 rounded-lg bg-logo-gold text-logo-deep lang-ar hidden">تواصل</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="pt-20 md:pt-24">
+      <!-- Hero -->
+      <section class="relative mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-16 md:pt-14 md:pb-24">
+        <div class="grid lg:grid-cols-[1.15fr_1fr] gap-12 lg:gap-16 items-center">
+          <div>
+            <p
+              class="text-brand-gold dark:text-logo-goldbright font-semibold text-sm tracking-wide mb-4 lang-en"
+              data-aos="fade-up"
+              data-aos-duration="600"
+            >
+              Software &amp; Accounting · Arabic &amp; English
+            </p>
+            <p
+              class="text-brand-gold dark:text-logo-goldbright font-semibold text-sm tracking-wide mb-4 lang-ar hidden"
+              data-aos="fade-up"
+              data-aos-duration="600"
+            >
+              برمجيات ومحاسبة · عربي وإنجليزي
+            </p>
+            <h1
+              class="text-4xl sm:text-5xl md:text-[3.25rem] font-extrabold text-brand-navy dark:text-white leading-[1.08] tracking-tight mb-6 lang-en"
+              data-aos="fade-up"
+              data-aos-delay="80"
+              data-aos-duration="650"
+            >
+              Building systems that match
+              <span class="gradient-text"> how you really work</span>.
+            </h1>
+            <h1
+              class="text-4xl sm:text-5xl md:text-[3.25rem] font-extrabold text-brand-navy dark:text-white leading-[1.08] tracking-tight mb-6 lang-ar hidden"
+              data-aos="fade-up"
+              data-aos-delay="80"
+              data-aos-duration="650"
+            >
+              نبني أنظمة
+              <span class="gradient-text">تلائم طريقة عملك</span>
+              فعلياً.
+            </h1>
+            <p
+              class="text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed mb-8 lang-en"
+              data-aos="fade-up"
+              data-aos-delay="140"
+              data-aos-duration="650"
+            >
+              Sir Consult delivers tailored ERP and business software — web, mobile, or desktop — with strong accounting,
+              inventory, and Egypt e-invoicing know-how.
+            </p>
+            <p
+              class="text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed mb-8 lang-ar hidden"
+              data-aos="fade-up"
+              data-aos-delay="140"
+              data-aos-duration="650"
+            >
+              سير كونسلت تقدّم ERP وأنظمة أعمال مخصصة على الويب أو الجوال أو سطح المكتب — مع محاسبة ومخازن وتكامل ضريبي
+              قوي.
+            </p>
+            <div
+              class="flex flex-wrap gap-3 mb-8"
+              data-aos="fade-up"
+              data-aos-delay="200"
+              data-aos-duration="650"
+            >
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center font-semibold text-white dark:text-logo-deep bg-brand-navy dark:bg-logo-gold dark:hover:bg-logo-goldbright px-6 py-3 rounded-xl hover:bg-brand-ink transition-all duration-300 shadow-soft dark:shadow-glowgold hover:shadow-lift hover:-translate-y-0.5 lang-en"
+                >Start a project</a
+              >
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center font-semibold text-white dark:text-logo-deep bg-brand-navy dark:bg-logo-gold dark:hover:bg-logo-goldbright px-6 py-3 rounded-xl hover:bg-brand-ink transition-all duration-300 shadow-soft dark:shadow-glowgold hover:shadow-lift hover:-translate-y-0.5 lang-ar hidden"
+                >ابدأ مشروعك</a
+              >
+              <a
+                href="#work"
+                class="inline-flex items-center justify-center font-semibold text-brand-navy dark:text-slate-100 border-2 border-slate-200 dark:border-logo-gold/40 bg-white dark:bg-white/5 px-6 py-3 rounded-xl hover:border-brand-gold/50 dark:hover:border-logo-xtra/60 hover:bg-amber-50/50 dark:hover:bg-white/10 transition-all duration-300 lang-en"
+                >View work samples</a
+              >
+              <a
+                href="#work"
+                class="inline-flex items-center justify-center font-semibold text-brand-navy dark:text-slate-100 border-2 border-slate-200 dark:border-logo-gold/40 bg-white dark:bg-white/5 px-6 py-3 rounded-xl hover:border-brand-gold/50 dark:hover:border-logo-xtra/60 hover:bg-amber-50/50 dark:hover:bg-white/10 transition-all duration-300 lang-ar hidden"
+                >معرض الأعمال</a
+              >
+            </div>
+            <p
+              class="text-sm text-slate-500 dark:text-slate-500 flex flex-wrap gap-x-4 gap-y-1 lang-en"
+              data-aos="fade-up"
+              data-aos-delay="260"
+            >
+              <span>Custom ERP &amp; integrations</span>
+              <span class="text-slate-300 dark:text-logo-gold/35">·</span>
+              <span>Clear scopes &amp; timelines</span>
+              <span class="text-slate-300 dark:text-logo-gold/35">·</span>
+              <span>Xtra ERP platform</span>
+            </p>
+            <p
+              class="text-sm text-slate-500 dark:text-slate-500 flex flex-wrap gap-x-4 gap-y-1 lang-ar hidden"
+              data-aos="fade-up"
+              data-aos-delay="260"
+            >
+              <span>ERP مخصص وتكاملات</span>
+              <span class="text-slate-300 dark:text-logo-gold/35">·</span>
+              <span>نطاق وزمن واضحان</span>
+              <span class="text-slate-300 dark:text-logo-gold/35">·</span>
+              <span>منصة Xtra ERP</span>
+            </p>
+          </div>
+          <div class="relative flex justify-center lg:justify-end" data-aos="zoom-in" data-aos-delay="120" data-aos-duration="800">
+            <div class="relative">
+              <div
+                class="absolute inset-4 bg-gradient-to-br from-amber-200/40 to-sky-200/40 dark:from-logo-gold/25 dark:to-logo-xtra/20 rounded-full blur-2xl scale-110"
+              ></div>
+              <img
+                src="img/5931802323925536158%281%29.jpg"
+                alt="Sir Consult"
+                class="relative w-56 h-56 sm:w-64 sm:h-64 rounded-full object-cover shadow-lift dark:shadow-glowgold ring-2 ring-slate-200/80 dark:ring-logo-gold/45 hover:scale-[1.02] transition-transform duration-500"
+              />
+              <div
+                class="absolute -bottom-4 -right-2 sm:right-0 bg-white dark:bg-logo-surface rounded-2xl px-4 py-3 shadow-soft dark:shadow-glowgold border border-slate-100 dark:border-logo-gold/25 text-sm font-medium text-brand-navy dark:text-white lang-en"
+              >
+                Xtra ERP — <span class="text-brand-xtra dark:text-logo-xtra">Adapt &amp; succeed</span>
+              </div>
+              <div
+                class="absolute -bottom-4 -right-2 sm:right-0 bg-white dark:bg-logo-surface rounded-2xl px-4 py-3 shadow-soft dark:shadow-glowgold border border-slate-100 dark:border-logo-gold/25 text-sm font-medium text-brand-navy dark:text-white lang-ar hidden"
+              >
+                Xtra ERP — <span class="text-brand-xtra dark:text-logo-xtra">تكيّف وانجح</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 About -->
+      <section id="about" class="py-16 md:py-24 border-t border-slate-200/80 dark:border-white/10 bg-white/60 dark:bg-logo-navy/35">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+            <div data-aos="fade-up">
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-en">01. About</p>
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-ar hidden">٠١. من نحن</p>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-en">Who we are</h2>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-ar hidden">من نكون</h2>
+            </div>
+          </div>
+          <div class="grid lg:grid-cols-3 gap-10 lg:gap-14">
+            <div class="lg:col-span-2 space-y-5 text-slate-600 dark:text-slate-400 text-lg leading-relaxed" data-aos="fade-up" data-aos-delay="60">
+              <p class="lang-en">
+                We are a software and accounting company focused on systems that teams adopt: clear workflows, reliable
+                numbers, and interfaces in Arabic or English. We scope greenfield products, extend
+                <strong class="text-brand-navy dark:text-logo-goldbright">Xtra ERP</strong>, and integrate with tax, payments, and commerce.
+              </p>
+              <p class="lang-ar hidden">
+                نحن شركة برمجيات ومحاسبة نركّز على أنظمة يعتمدها الفريق: تدفقات واضحة، أرقام موثوقة، وواجهات بالعربية أو
+                الإنجليزية. نحدد منتجات جديدة، نوسّع
+                <strong class="text-brand-navy dark:text-logo-goldbright">Xtra ERP</strong>
+                ، وندمج مع الضرائب والمدفوعات والتجارة.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div
+                class="p-5 rounded-2xl bg-slate-50 dark:bg-logo-surface/80 border border-slate-100 dark:border-logo-gold/20 hover:border-amber-200/60 dark:hover:border-logo-gold/50 hover:shadow-soft transition-all duration-300"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <p class="text-2xl font-bold text-brand-gold dark:text-logo-goldbright">15+</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 lang-en">Yrs combined ERP &amp; product</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 lang-ar hidden">سنوات ERP ومنتجات</p>
+              </div>
+              <div
+                class="p-5 rounded-2xl bg-slate-50 dark:bg-logo-surface/80 border border-slate-100 dark:border-logo-xtra/25 hover:border-sky-200/60 dark:hover:border-logo-xtra/50 hover:shadow-soft transition-all duration-300"
+                data-aos="fade-up"
+                data-aos-delay="160"
+              >
+                <p class="text-2xl font-bold text-brand-xtra dark:text-logo-xtra lang-en">RTL</p>
+                <p class="text-2xl font-bold text-brand-xtra dark:text-logo-xtra lang-ar hidden">ثنائي</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 lang-en">Bilingual UX</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 lang-ar hidden">عربي / إنجليزي</p>
+              </div>
+              <div
+                class="p-5 rounded-2xl bg-slate-50 dark:bg-logo-surface/80 border border-slate-100 dark:border-white/10 col-span-2 hover:border-slate-200 dark:hover:border-logo-gold/30 hover:shadow-soft transition-all"
+                data-aos="fade-up"
+                data-aos-delay="220"
+              >
+                <p class="font-semibold text-brand-navy dark:text-white lang-en">Web · Mobile · Desktop</p>
+                <p class="font-semibold text-brand-navy dark:text-white lang-ar hidden">ويب · موبايل · سطح المكتب</p>
+                <p class="text-sm text-slate-500 dark:text-slate-500 mt-1 lang-en">One roadmap — pick the surfaces your ops need.</p>
+                <p class="text-sm text-slate-500 dark:text-slate-500 mt-1 lang-ar hidden">خارطة طريق واحدة — حسب احتياجك.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 Services -->
+      <section id="services" class="py-16 md:py-24 bg-slate-50/80 dark:bg-logo-deep/60">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="max-w-2xl mb-12" data-aos="fade-up">
+            <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-en">02. How we help</p>
+            <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-ar hidden">٠٢. كيف نساعدك</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-en">Solutions that fit your business</h2>
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-ar hidden">حلول تلائم نشاطك</h2>
+            <p class="mt-3 text-slate-600 dark:text-slate-400 lang-en">
+              Whether you are digitizing inventory or launching a full ERP—clear outcomes, no jargon overload.
+            </p>
+            <p class="mt-3 text-slate-600 dark:text-slate-400 lang-ar hidden">
+              سواء رقمنة المخزون أو إطلاق ERP كامل — نتائج واضحة دون إغراق مصطلحي.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <article
+              class="group bg-white dark:bg-logo-surface/90 p-8 rounded-2xl border border-slate-100 dark:border-logo-gold/15 shadow-sm dark:shadow-glowgold/10 hover:shadow-lift hover:-translate-y-1 transition-all duration-300"
+              data-aos="fade-up"
+              data-aos-delay="0"
+            >
+              <div
+                class="w-11 h-11 rounded-xl bg-amber-50 dark:bg-logo-gold/15 text-brand-gold dark:text-logo-goldbright flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"
+              >
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white lang-en">Custom systems</h3>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white lang-ar hidden">أنظمة مخصصة</h3>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm leading-relaxed lang-en">
+                Production, training, recruitment, fulfillment — your rules, roles, and approvals in one place.
+              </p>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm leading-relaxed lang-ar hidden">
+                إنتاج، تدريب، توظيف، تنفيذ طلبات — قواعدك وصلاحياتك في مكان واحد.
+              </p>
+            </article>
+            <article
+              class="group bg-white dark:bg-logo-surface/90 p-8 rounded-2xl border border-slate-100 dark:border-logo-xtra/20 shadow-sm dark:shadow-glowxtra/5 hover:shadow-lift hover:-translate-y-1 transition-all duration-300"
+              data-aos="fade-up"
+              data-aos-delay="80"
+            >
+              <div
+                class="w-11 h-11 rounded-xl bg-sky-50 dark:bg-logo-xtra/15 text-brand-xtra dark:text-logo-xtra flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"
+              >
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white lang-en">Web, mobile &amp; desktop</h3>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white lang-ar hidden">ويب وموبايل وسطح مكتب</h3>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm leading-relaxed lang-en">
+                Use one stack or combine channels — same data model and a consistent experience.
+              </p>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm leading-relaxed lang-ar hidden">
+                قناة واحدة أو مدمجة — نموذج بيانات واحد وتجربة متسقة.
+              </p>
+            </article>
+            <article
+              class="group bg-white dark:bg-logo-surface/90 p-8 rounded-2xl border border-slate-100 dark:border-logo-gold/15 shadow-sm hover:shadow-lift hover:-translate-y-1 transition-all duration-300 md:col-span-2 lg:col-span-1"
+              data-aos="fade-up"
+              data-aos-delay="160"
+            >
+              <div
+                class="w-11 h-11 rounded-xl bg-amber-50 dark:bg-logo-gold/15 text-brand-gold dark:text-logo-goldbright flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"
+              >
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white lang-en">Accounting &amp; compliance</h3>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white lang-ar hidden">محاسبة وامتثال</h3>
+              <ul class="mt-3 space-y-2 text-slate-600 dark:text-slate-400 text-sm lang-en list-disc ps-5">
+                <li>GL, trial balance, financial reports</li>
+                <li>Inventory &amp; warehouses</li>
+                <li>Sales &amp; purchases · Customers &amp; suppliers</li>
+                <li>Tax integration — e-invoice &amp; e-receipt</li>
+              </ul>
+              <ul class="mt-3 space-y-2 text-slate-600 dark:text-slate-400 text-sm lang-ar hidden list-disc ps-5">
+                <li>الحسابات (قيود – ميزان مراجعة – تقارير مالية)</li>
+                <li>المخازن</li>
+                <li>المبيعات والمشتريات · العملاء والموردين</li>
+                <li>تكامل مع منظومة الضرائب لرفع الفاتورة والإيصال الإلكتروني</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 Xtra -->
+      <section id="xtra" class="py-16 md:py-24 bg-white dark:bg-logo-navy/40 border-t border-slate-200/80 dark:border-white/10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+            <div data-aos="fade-up" data-aos-duration="700">
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-en">03. Xtra ERP</p>
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-ar hidden">٠٣. Xtra ERP</p>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white mb-4 lang-en">
+                Our flagship platform — <span class="text-brand-xtra dark:text-logo-xtra">adapt and succeed</span>
+              </h2>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white mb-4 lang-ar hidden">
+                منصتنا الرئيسية — <span class="text-brand-xtra dark:text-logo-xtra">تكيّف وانجح</span>
+              </h2>
+              <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6 lang-en">
+                Unlimited invoices, currencies, cost centers, journal types, final accounts, users, warehouses, languages,
+                branches — plus HR, manufacturing, designers, and online/offline operation.
+              </p>
+              <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6 lang-ar hidden">
+                فواتير، عملات، مراكز كلف، قيود، حسابات ختامية، مستخدمون، مستودعات، لغات، فروع — إضافة لموارد بشرية،
+                تصنيع، مصممات، وأونلاين/أوفلاين.
+              </p>
+              <a
+                href="https://www.xtra.co.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 font-semibold text-logo-deep bg-logo-xtra dark:bg-logo-xtra px-6 py-3 rounded-xl hover:bg-logo-xtradim dark:hover:bg-logo-xtradim transition-all shadow-sm dark:shadow-glowxtra hover:shadow-md hover:-translate-y-0.5"
+              >
+                <span class="lang-en">Download Xtra demo</span>
+                <span class="lang-ar hidden">تحميل تجربة Xtra</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+              </a>
+            </div>
+            <div class="space-y-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="grid grid-cols-2 gap-4">
+                <button
+                  type="button"
+                  class="xtra-lightbox rounded-2xl overflow-hidden border border-slate-200 dark:border-logo-xtra/30 hover:border-brand-xtra/40 dark:hover:border-logo-xtra shadow-sm hover:shadow-md dark:hover:shadow-glowxtra/20 transition-all hover:-translate-y-0.5"
+                  data-full="Screenshot%202026-03-30%20103822.png"
+                >
+                  <img src="Screenshot%202026-03-30%20103822.png" alt="Xtra core features" class="w-full h-40 object-cover object-top" />
+                </button>
+                <button
+                  type="button"
+                  class="xtra-lightbox rounded-2xl overflow-hidden border border-slate-200 dark:border-logo-xtra/30 hover:border-brand-xtra/40 dark:hover:border-logo-xtra shadow-sm hover:shadow-md dark:hover:shadow-glowxtra/20 transition-all hover:-translate-y-0.5"
+                  data-full="Screenshot%202026-03-30%20103905.png"
+                >
+                  <img src="Screenshot%202026-03-30%20103905.png" alt="Xtra advanced features" class="w-full h-40 object-cover object-top" />
+                </button>
+              </div>
+              <div class="p-6 rounded-2xl bg-slate-50 dark:bg-logo-surface/80 border border-slate-100 dark:border-logo-gold/20">
+                <h3 class="font-bold text-brand-navy dark:text-white mb-3 text-sm lang-en">Core · Advanced</h3>
+                <h3 class="font-bold text-brand-navy dark:text-white mb-3 text-sm lang-ar hidden">أساسي · متقدم</h3>
+                <div class="flex flex-wrap gap-2 lang-en">
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">Invoices</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">Currencies</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">Cost centers</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">HR &amp; MFG</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">Report designer</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sky-50 dark:bg-logo-xtra/20 border border-sky-100 dark:border-logo-xtra/40 text-brand-xtradark dark:text-logo-xtra">Offline capable</span>
+                </div>
+                <div class="flex flex-wrap gap-2 lang-ar hidden">
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">فواتير</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">عملات</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">مراكز كلف</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">موارد بشرية وتصنيع</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white dark:bg-logo-deep border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">مصمم تقارير</span>
+                  <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sky-50 dark:bg-logo-xtra/20 border border-sky-100 dark:border-logo-xtra/40 text-brand-xtradark dark:text-logo-xtra">أوفلاين</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Work -->
+      <section id="work" class="py-16 md:py-24 bg-slate-50/80 dark:bg-logo-deep/60 border-t border-slate-200/80 dark:border-white/10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12" data-aos="fade-up">
+            <div>
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-en">04. Work samples</p>
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-ar hidden">٠٤. أعمال</p>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-en">Shipped interfaces</h2>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-ar hidden">واجهات منجزة</h2>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 max-w-xl lang-en">Industry dashboards we’ve delivered — click an image to enlarge.</p>
+              <p class="mt-2 text-slate-600 dark:text-slate-400 max-w-xl lang-ar hidden">لوحات قطاعية — انقر للتكبير.</p>
+            </div>
+            <a
+              href="https://drive.google.com/drive/folders/1AkNreY6AY9dlFegyoOBji4Sud1AG-qka?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 font-semibold text-brand-navy dark:text-logo-goldbright border-2 border-slate-200 dark:border-logo-gold/35 bg-white dark:bg-logo-surface/80 px-5 py-2.5 rounded-xl hover:border-brand-gold/40 dark:hover:border-logo-xtra/50 transition-colors shrink-0"
+            >
+              <svg class="w-5 h-5 text-brand-gold dark:text-logo-gold" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L4 9v12h16V9l-8-6z"/></svg>
+              <span class="lang-en">Product videos</span>
+              <span class="lang-ar hidden">فيديوهات</span>
+            </a>
+          </div>
+
+          <div class="space-y-14">
+            <div data-aos="fade-up">
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white mb-4 lang-en">Nuit — perfume production &amp; commerce</h3>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white mb-4 lang-ar hidden">Nuit — إنتاج عطور وتجارة</h3>
+              <div class="grid md:grid-cols-3 gap-4">
+                <button type="button" class="work-lightbox group rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-logo-surface/90 shadow-sm hover:shadow-lift dark:hover:shadow-glowgold/10 transition-all" data-full="img/Screenshot%202026-03-30%20094006.png">
+                  <img src="img/Screenshot%202026-03-30%20094006.png" alt="Nuit maceration" class="w-full h-44 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                </button>
+                <button type="button" class="work-lightbox group rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-logo-surface/90 shadow-sm hover:shadow-lift dark:hover:shadow-glowgold/10 transition-all" data-full="img/Screenshot%202026-03-30%20094558.png">
+                  <img src="img/Screenshot%202026-03-30%20094558.png" alt="Nuit production" class="w-full h-44 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                </button>
+                <button type="button" class="work-lightbox group rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-logo-surface/90 shadow-sm hover:shadow-lift dark:hover:shadow-glowgold/10 transition-all" data-full="img/Screenshot%202026-03-30%20094854.png">
+                  <img src="img/Screenshot%202026-03-30%20094854.png" alt="Nuit fulfillment" class="w-full h-44 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                </button>
+              </div>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="80">
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white mb-4 lang-en">Place Guide — academy &amp; recruitment</h3>
+              <h3 class="text-lg font-bold text-brand-navy dark:text-white mb-4 lang-ar hidden">Place Guide — أكاديمية وتوظيف</h3>
+              <div class="grid md:grid-cols-3 gap-4">
+                <button type="button" class="work-lightbox group rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-logo-surface/90 shadow-sm hover:shadow-lift dark:hover:shadow-glowgold/10 transition-all" data-full="img/place.png">
+                  <img src="img/place.png" alt="Training" class="w-full h-44 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                </button>
+                <button type="button" class="work-lightbox group rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-logo-surface/90 shadow-sm hover:shadow-lift dark:hover:shadow-glowgold/10 transition-all" data-full="img/place_rec.png">
+                  <img src="img/place_rec.png" alt="Matching" class="w-full h-44 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                </button>
+                <button type="button" class="work-lightbox group rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-logo-surface/90 shadow-sm hover:shadow-lift dark:hover:shadow-glowgold/10 transition-all" data-full="img/place_acc.png">
+                  <img src="img/place_acc.png" alt="Job order" class="w-full h-44 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 Process -->
+      <section id="process" class="py-16 md:py-24 bg-white dark:bg-logo-navy/35 border-t border-slate-200/80 dark:border-white/10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="max-w-2xl mb-14" data-aos="fade-up">
+            <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-en">05. How we work</p>
+            <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-ar hidden">٠٥. طريقة العمل</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-en">A simple, predictable flow</h2>
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white lang-ar hidden">تدفق بسيط ومتوقع</h2>
+            <p class="mt-3 text-slate-600 dark:text-slate-400 lang-en">So you always know scope, milestones, and what happens next.</p>
+            <p class="mt-3 text-slate-600 dark:text-slate-400 lang-ar hidden">لتعرف النطاق، المراحل، والخطوة التالية.</p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="relative" data-aos="fade-up" data-aos-delay="0">
+              <span class="text-4xl font-extrabold text-amber-100 dark:text-logo-gold/20 absolute -top-2 -start-1 select-none">01</span>
+              <div class="relative pt-8 ps-2">
+                <h3 class="font-bold text-brand-navy dark:text-white lang-en">Discovery</h3>
+                <h3 class="font-bold text-brand-navy dark:text-white lang-ar hidden">استكشاف</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-en">Goals, constraints, timeline — we align on the fastest path.</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-ar hidden">الأهداف والقيود والجدول — نتوافق على المسار الأسرع.</p>
+              </div>
+            </div>
+            <div class="relative" data-aos="fade-up" data-aos-delay="80">
+              <span class="text-4xl font-extrabold text-amber-100 dark:text-logo-gold/20 absolute -top-2 -start-1 select-none">02</span>
+              <div class="relative pt-8 ps-2">
+                <h3 class="font-bold text-brand-navy dark:text-white lang-en">Scope &amp; proposal</h3>
+                <h3 class="font-bold text-brand-navy dark:text-white lang-ar hidden">النطاق والعرض</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-en">Deliverables, milestones, and estimate — written and clear.</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-ar hidden">المخرجات والمراحل والتقدير — كتابياً وواضحاً.</p>
+              </div>
+            </div>
+            <div class="relative" data-aos="fade-up" data-aos-delay="160">
+              <span class="text-4xl font-extrabold text-amber-100 dark:text-logo-gold/20 absolute -top-2 -start-1 select-none">03</span>
+              <div class="relative pt-8 ps-2">
+                <h3 class="font-bold text-brand-navy dark:text-white lang-en">Build &amp; demos</h3>
+                <h3 class="font-bold text-brand-navy dark:text-white lang-ar hidden">البناء والعروض</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-en">Regular check-ins and working software before final polish.</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-ar hidden">متابعة دورية وبرنامج يعمل قبل اللمسات الأخيرة.</p>
+              </div> 
+            </div>
+            <div class="relative" data-aos="fade-up" data-aos-delay="240">
+              <span class="text-4xl font-extrabold text-amber-100 dark:text-logo-gold/20 absolute -top-2 -start-1 select-none">04</span>
+              <div class="relative pt-8 ps-2">
+                <h3 class="font-bold text-brand-navy dark:text-white lang-en">Delivery &amp; support</h3>
+                <h3 class="font-bold text-brand-navy dark:text-white lang-ar hidden">التسليم والدعم</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-en">Handoff, docs, and optional follow-up after go-live.</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 lang-ar hidden">التسليم، الوثائق، ومتابعة اختيارية بعد الإطلاق.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 Contact -->
+      <section id="contact" class="py-16 md:py-24 bg-slate-50 dark:bg-logo-deep/70 border-t border-slate-200/80 dark:border-white/10">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="grid lg:grid-cols-2 gap-14">
+            <div data-aos="fade-up">
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-en">06. Contact</p>
+              <p class="text-brand-gold dark:text-logo-goldbright font-bold text-sm mb-2 lang-ar hidden">٠٦. تواصل</p>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white mb-4 lang-en">Tell us what you need</h2>
+              <h2 class="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white mb-4 lang-ar hidden">صف احتياجك</h2>
+              <p class="text-slate-600 dark:text-slate-400 mb-8 lang-en">We’ll reply with questions or a short proposal.</p>
+              <p class="text-slate-600 dark:text-slate-400 mb-8 lang-ar hidden">نرد بأسئلة أو عرض مختصر.</p>
+
+              <div class="space-y-3 mb-10">
+                <details class="faq group bg-white dark:bg-logo-surface/90 rounded-xl border border-slate-200 dark:border-logo-gold/20 open:shadow-soft dark:open:shadow-glowgold/10 transition-shadow">
+                  <summary class="cursor-pointer list-none font-medium text-brand-navy dark:text-white px-5 py-4 flex justify-between items-center gap-4">
+                    <span class="lang-en">How do you price projects?</span>
+                    <span class="lang-ar hidden">كيف تُسعّر المشاريع؟</span>
+                    <span class="text-slate-400 dark:text-logo-gold/50 shrink-0 group-open:rotate-180 transition-transform">▼</span>
+                  </summary>
+                  <div class="px-5 pb-4 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-white/10 pt-3 lang-en">
+                    Fixed phases when scope is clear; larger programs split into milestones — always aligned in writing first.
+                  </div>
+                  <div class="px-5 pb-4 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-white/10 pt-3 lang-ar hidden">
+                    مراحل بسعر ثابت عند وضوح النطاق؛ برامج أكبر على محطات — كل ذلك موثّق مسبقاً.
+                  </div>
+                </details>
+                <details class="faq group bg-white dark:bg-logo-surface/90 rounded-xl border border-slate-200 dark:border-logo-gold/20 open:shadow-soft dark:open:shadow-glowgold/10 transition-shadow">
+                  <summary class="cursor-pointer list-none font-medium text-brand-navy dark:text-white px-5 py-4 flex justify-between items-center gap-4">
+                    <span class="lang-en">Arabic / English?</span>
+                    <span class="lang-ar hidden">عربي / إنجليزي؟</span>
+                    <span class="text-slate-400 dark:text-logo-gold/50 shrink-0 group-open:rotate-180 transition-transform">▼</span>
+                  </summary>
+                  <div class="px-5 pb-4 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-white/10 pt-3 lang-en">
+                    Both — documentation, UI, and calls in the language your team prefers.
+                  </div>
+                  <div class="px-5 pb-4 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-white/10 pt-3 lang-ar hidden">
+                    الاثنان — وثائق، واجهات، ومكالمات باللغة التي تفضّلونها.
+                  </div>
+                </details>
+                <details class="faq group bg-white dark:bg-logo-surface/90 rounded-xl border border-slate-200 dark:border-logo-gold/20 open:shadow-soft dark:open:shadow-glowgold/10 transition-shadow">
+                  <summary class="cursor-pointer list-none font-medium text-brand-navy dark:text-white px-5 py-4 flex justify-between items-center gap-4">
+                    <span class="lang-en">What do you need to start?</span>
+                    <span class="lang-ar hidden">ماذا تحتاجون للبدء؟</span>
+                    <span class="text-slate-400 dark:text-logo-gold/50 shrink-0 group-open:rotate-180 transition-transform">▼</span>
+                  </summary>
+                  <div class="px-5 pb-4 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-white/10 pt-3 lang-en">
+                    A short problem description, deadlines, examples or Drive folder — NDA-friendly.
+                  </div>
+                  <div class="px-5 pb-4 text-sm text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-white/10 pt-3 lang-ar hidden">
+                    وصف المشكلة، المواعيد، أمثلة أو مجلد Drive — مع سرية عند الحاجة.
+                  </div>
+                </details>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <a href="mailto:Sirconsult@xtra.co.com" class="font-semibold text-brand-xtra dark:text-logo-xtra hover:underline">Sirconsult@xtra.co.com</a>
+                <div class="flex flex-wrap gap-4 text-slate-700 dark:text-slate-300">
+                  <a href="tel:+201103165060" class="hover:text-brand-navy dark:hover:text-logo-goldbright transition-colors">01103165060</a>
+                  <a href="tel:+2011033165080" class="hover:text-brand-navy dark:hover:text-logo-goldbright transition-colors">011033165080</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white dark:bg-logo-surface/90 p-8 rounded-2xl border border-slate-200 dark:border-logo-gold/20 shadow-soft dark:shadow-glowgold/10" data-aos="fade-up" data-aos-delay="100">
+              <form action="https://formsubmit.co/Sirconsult@xtra.co.com" method="POST" class="space-y-5">
+                <input type="hidden" name="_subject" value="Sir Consult — Website inquiry" />
+                <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+                <input type="hidden" name="_template" value="table" />
+                <div>
+                  <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1 lang-en">Name</label>
+                  <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1 lang-ar hidden">الاسم</label>
+                  <input name="name" required class="w-full rounded-xl border border-slate-200 dark:border-white/15 dark:bg-logo-deep dark:text-white px-4 py-3 focus:ring-2 focus:ring-brand-gold/30 dark:focus:ring-logo-gold/40 focus:border-brand-gold dark:focus:border-logo-gold outline-none transition-shadow" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Email</label>
+                  <input type="email" name="email" required class="w-full rounded-xl border border-slate-200 dark:border-white/15 dark:bg-logo-deep dark:text-white px-4 py-3 focus:ring-2 focus:ring-brand-gold/30 dark:focus:ring-logo-gold/40 focus:border-brand-gold dark:focus:border-logo-gold outline-none transition-shadow" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1 lang-en">Phone (optional)</label>
+                  <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1 lang-ar hidden">الهاتف (اختياري)</label>
+                  <input type="tel" name="phone" class="w-full rounded-xl border border-slate-200 dark:border-white/15 dark:bg-logo-deep dark:text-white px-4 py-3 focus:ring-2 focus:ring-brand-gold/30 dark:focus:ring-logo-gold/40 focus:border-brand-gold dark:focus:border-logo-gold outline-none transition-shadow" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1 lang-en">Project details</label>
+                  <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1 lang-ar hidden">تفاصيل المشروع</label>
+                  <textarea name="message" required rows="5" class="w-full rounded-xl border border-slate-200 dark:border-white/15 dark:bg-logo-deep dark:text-white px-4 py-3 focus:ring-2 focus:ring-brand-gold/30 dark:focus:ring-logo-gold/40 focus:border-brand-gold dark:focus:border-logo-gold outline-none transition-shadow resize-y"></textarea>
+                </div>
+                <button type="submit" class="w-full font-bold text-white dark:text-logo-deep bg-brand-navy dark:bg-logo-gold dark:hover:bg-logo-goldbright py-3.5 rounded-xl hover:bg-brand-ink transition-all hover:-translate-y-0.5 shadow-sm dark:shadow-glowgold">
+                  <span class="lang-en">Send message</span>
+                  <span class="lang-ar hidden">إرسال</span>
+                </button>
+                <p class="text-xs text-slate-400 dark:text-slate-500 lang-en">Uses FormSubmit — confirm email on first use if prompted.</p>
+                <p class="text-xs text-slate-400 dark:text-slate-500 lang-ar hidden">FormSubmit — قد يُطلب تأكيد البريد عند أول إرسال.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-10 border-t border-slate-200 dark:border-white/10 bg-white dark:bg-logo-navy/90">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3 text-sm text-slate-500 dark:text-slate-400">
+          <img src="img/5931802323925536158%281%29.jpg" alt="" class="w-9 h-9 rounded-full object-cover opacity-90 ring-2 ring-transparent dark:ring-logo-gold/30" />
+          <span>© <span id="y"></span> Sir Consult</span>
+        </div>
+        <a href="https://www.xtra.co.com/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-brand-xtra dark:text-logo-xtra hover:underline">Xtra ERP</a>
+      </div>
+    </footer>
+
+    <div
+      id="lightbox"
+      class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-900/90 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+    >
+      <button type="button" id="lightbox-close" class="absolute top-4 end-4 text-white/90 hover:text-white p-2 rounded-lg hover:bg-white/10" aria-label="Close">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <img id="lightbox-img" src="" alt="" class="max-h-[90vh] max-w-full object-contain rounded-xl shadow-2xl" />
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      (function () {
+        var html = document.documentElement;
+        var STORAGE = "sirconsult-lang";
+        var THEME_KEY = "sirconsult-theme";
+
+        function applyTheme(theme) {
+          if (theme === "dark") html.classList.add("dark");
+          else html.classList.remove("dark");
+          try {
+            localStorage.setItem(THEME_KEY, theme);
+          } catch (e) {}
+          if (typeof AOS !== "undefined") AOS.refresh();
+        }
+
+        var tSaved = null;
+        try {
+          tSaved = localStorage.getItem(THEME_KEY);
+        } catch (e) {}
+        applyTheme(tSaved === "dark" ? "dark" : "light");
+
+        function toggleTheme() {
+          applyTheme(html.classList.contains("dark") ? "light" : "dark");
+        }
+        ["theme-toggle", "theme-toggle-mobile"].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.addEventListener("click", toggleTheme);
+        });
+
+        function applyLang(lang) {
+          var isAr = lang === "ar";
+          html.lang = isAr ? "ar" : "en";
+          html.dir = isAr ? "rtl" : "ltr";
+          document.querySelectorAll(".lang-en").forEach(function (el) {
+            el.classList.toggle("hidden", isAr);
+          });
+          document.querySelectorAll(".lang-ar").forEach(function (el) {
+            el.classList.toggle("hidden", !isAr);
+          });
+          try {
+            localStorage.setItem(STORAGE, lang);
+          } catch (e) {}
+          if (typeof AOS !== "undefined") AOS.refresh();
+        }
+
+        var saved = null;
+        try {
+          saved = localStorage.getItem(STORAGE);
+        } catch (e) {}
+        applyLang(saved === "ar" ? "ar" : "en");
+
+        function toggleLang() {
+          applyLang(html.lang === "ar" ? "en" : "ar");
+        }
+        ["lang-toggle", "lang-toggle-mobile"].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.addEventListener("click", toggleLang);
+        });
+
+        AOS.init({
+          duration: 700,
+          easing: "ease-out-cubic",
+          once: true,
+          offset: 60,
+          disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+        });
+
+        var header = document.getElementById("site-header");
+        window.addEventListener(
+          "scroll",
+          function () {
+            if (window.scrollY > 12) {
+              header.classList.add("shadow-md");
+            } else {
+              header.classList.remove("shadow-md");
+            }
+          },
+          { passive: true }
+        );
+
+        var sections = ["about", "services", "xtra", "work", "process", "contact"];
+        var navLinks = document.querySelectorAll(".nav-link[data-section]");
+        function setActive() {
+          var y = window.scrollY + 120;
+          var current = sections[0];
+          sections.forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el && el.offsetTop <= y) current = id;
+          });
+          navLinks.forEach(function (a) {
+            a.classList.toggle("active", a.getAttribute("data-section") === current);
+          });
+        }
+        window.addEventListener("scroll", setActive, { passive: true });
+        setActive();
+
+        var mm = document.getElementById("mobile-menu");
+        var mb = document.getElementById("mobile-menu-btn");
+        mb.addEventListener("click", function () {
+          mm.classList.toggle("hidden");
+        });
+        document.querySelectorAll(".mobile-nav-link").forEach(function (a) {
+          a.addEventListener("click", function () {
+            mm.classList.add("hidden");
+          });
+        });
+
+        var lb = document.getElementById("lightbox");
+        var lbImg = document.getElementById("lightbox-img");
+        var lbClose = document.getElementById("lightbox-close");
+        function openLightbox(src, alt) {
+          lbImg.src = src;
+          lbImg.alt = alt || "";
+          lb.classList.remove("hidden");
+          lb.classList.add("flex");
+          document.body.style.overflow = "hidden";
+        }
+        function closeLightbox() {
+          lb.classList.add("hidden");
+          lb.classList.remove("flex");
+          document.body.style.overflow = "";
+          lbImg.src = "";
+        }
+        document.querySelectorAll(".work-lightbox, .xtra-lightbox").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var full = btn.getAttribute("data-full");
+            var img = btn.querySelector("img");
+            if (full) {
+              try {
+                full = decodeURIComponent(full);
+              } catch (e) {}
+              openLightbox(full, img && img.alt);
+            }
+          });
+        });
+        lbClose.addEventListener("click", closeLightbox);
+        lb.addEventListener("click", function (e) {
+          if (e.target === lb) closeLightbox();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") closeLightbox();
+        });
+
+        document.getElementById("y").textContent = new Date().getFullYear();
+      })();
+    </script>
+  </body>
+</html>
